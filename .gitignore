@@ -1,3 +1,4 @@
 DotClean.exe
 .DS_Store
 ._*
+/dist/
